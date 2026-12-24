@@ -1,0 +1,42 @@
+{
+  "name": "Rebecca Protten",
+  "slug": "rebecca-protten",
+  "short_name": "Protten",
+  "also_known_as": "Rebecca Freundlich; Rebecca Freundlich Protten",
+  "era": "Modern",
+  "role": "Afro-Caribbean Moravian evangelist and teacher on St. Thomas, in Germany, and on the Gold Coast",
+  "born": {"year": 1718, "circa": true, "date": "c. 1718", "place": "Antigua, British West Indies", "sources": ["sensbach", "wikipedia"]},
+  "died": {"year": 1780, "date": "1780", "place": "Christiansborg, Gold Coast (now Accra, Ghana)", "cause": "Unknown", "sources": ["sensbach", "wikipedia"]},
+  "summary": "Born in Antigua to an African mother and a European father, Rebecca was kidnapped as a child and enslaved on the Danish island of St. Thomas. Freed as a young woman, she joined the Moravian mission and became its leading evangelist among enslaved women, helping build one of the first mass Black Protestant congregations in the Americas. Her marriage to the white Moravian missionary Matthäus Freundlich led to their imprisonment in 1738–1739. She later lived among the Moravians in Germany, married the Gold Coast-born missionary Christian Jacob Protten, and spent her last years running a school at Christiansborg in West Africa. Historian Jon Sensbach's Rebecca's Revival brought her story to wide attention.",
+  "key_dates": [
+    {"year": 1724, "circa": true, "label": "Kidnapped from Antigua as a child and sold into slavery on St. Thomas, Danish West Indies", "sources": ["sensbach", "wikipedia"]},
+    {"year": 1735, "circa": true, "label": "Freed by her owner's family as a young woman; already a Christian, she joins the Moravian mission led by Friedrich Martin", "sources": ["sensbach", "oldendorp"]},
+    {"year": 1738, "label": "Marries the German Moravian missionary Matthäus Freundlich; both are imprisoned when authorities refuse to recognize the marriage", "sources": ["sensbach", "oldendorp"]},
+    {"year": 1739, "label": "Released after Count Nikolaus von Zinzendorf arrives on St. Thomas (January)", "sources": ["sensbach", "oldendorp"]},
+    {"year": 1742, "label": "Moves to the Moravian communities in Germany; Matthäus Freundlich dies", "sources": ["sensbach", "wikipedia"]},
+    {"year": 1746, "label": "Marries Christian Jacob Protten, a Ga-Danish missionary from the Gold Coast; ordained a deaconess among the Moravians, according to Sensbach", "sources": ["sensbach"]},
+    {"year": 1765, "circa": true, "label": "Moves with Christian Protten to Christiansborg on the Gold Coast to teach mixed-race children (sources give 1763 or 1765)", "sources": ["sensbach", "wikipedia"]}
+  ],
+  "accomplishments": [
+    {"text": "Led Bible studies, prayer meetings, and evangelism among enslaved women on St. Thomas in the 1730s, a central figure in one of the earliest large Black Protestant congregations in the Atlantic world.", "sources": ["sensbach", "oldendorp"]},
+    {"text": "Was among the first women of African descent known to have been ordained in a Protestant church, as a Moravian deaconess.", "sources": ["sensbach"]},
+    {"text": "Her marriage to Matthäus Freundlich was one of the first recorded interracial marriages in the Moravian mission field, and was defended by Zinzendorf.", "sources": ["sensbach", "oldendorp"]},
+    {"text": "Lived and worked among the Moravian communities of Germany, where she was a well-known figure.", "sources": ["sensbach", "wikipedia"]},
+    {"text": "Ran a school for children at Christiansborg, on the Gold Coast, with her husband Christian Protten, continuing it after his death in 1769.", "sources": ["sensbach", "wikipedia"]},
+    {"text": "Her story, recovered from Moravian archives, became the basis of Jon Sensbach's Rebecca's Revival (2005).", "sources": ["sensbach"]}
+  ],
+  "persecuted_others_note": "No record of Rebecca Protten supporting or carrying out persecution of anyone. Like the Moravian mission generally, she taught enslaved converts obedience to their masters and did not challenge slavery itself, a point historians discuss.",
+  "persecuted_others": [],
+  "persecution_note": "Rebecca was enslaved as a child. Planters, Reformed clergy, and colonial officials on St. Thomas opposed the Moravian mission to enslaved people, and in 1738 she and her husband were imprisoned.",
+  "persecution": [
+    {"year": 1724, "circa": true, "title": "Kidnapping and enslavement", "summary": "Taken from Antigua as a child and sold into slavery on St. Thomas, where she served in the household of a Dutch planter family.", "responsible": [{"name": "Unknown kidnappers and slave traders", "role": "Took her from Antigua and sold her", "jurisdiction": "Caribbean slave trade", "type": "group"}], "outcome": "Enslaved until freed as a young woman.", "sources": ["sensbach", "wikipedia"]},
+    {"year": 1738, "date": "1738–January 1739", "title": "Imprisonment over her marriage and preaching", "summary": "St. Thomas's colonial authorities, encouraged by the island's Dutch Reformed clergy and by planters hostile to teaching enslaved people, declared her marriage to Matthäus Freundlich invalid because it had not been performed by an approved minister, and jailed the couple, along with the mission leader Friedrich Martin. Sources also describe the authorities as seeing her preaching to enslaved people as a threat.", "responsible": [{"name": "Colonial officials of St. Thomas", "role": "Ordered the arrests", "jurisdiction": "Danish West India Company colony of St. Thomas", "type": "state"}, {"name": "Dutch Reformed clergy on St. Thomas", "role": "Opposed the Moravian mission and the validity of the marriage", "jurisdiction": "Reformed church on St. Thomas", "type": "church"}, {"name": "Planters of St. Thomas", "role": "Opposed the mission to enslaved people", "jurisdiction": "St. Thomas", "type": "group"}], "defended_by": [{"name": "Count Nikolaus Ludwig von Zinzendorf", "role": "Moravian leader who arrived in January 1739 and secured their release"}], "outcome": "Released in January 1739.", "sources": ["sensbach", "oldendorp"]}
+  ],
+  "excommunication_note": "Rebecca Protten was never excommunicated; she remained a member and officer of the Moravian Church all her life.",
+  "excommunications": [],
+  "sources": [
+    {"id": "oldendorp", "type": "primary", "citation": "C. G. A. Oldendorp, History of the Mission of the Evangelical Brethren on the Caribbean Islands of St. Thomas, St. Croix, and St. John (1777), ed. Johann Jakob Bossard; English trans. Arnold R. Highfield and Vladimir Barac. Ann Arbor: Karoma, 1987."},
+    {"id": "sensbach", "type": "scholarly", "citation": "Jon F. Sensbach, Rebecca's Revival: Creating Black Christianity in the Atlantic World. Cambridge, MA: Harvard University Press, 2005."},
+    {"id": "wikipedia", "type": "reference", "citation": "\"Rebecca Protten.\" Wikipedia.", "url": "https://en.wikipedia.org/wiki/Rebecca_Protten"}
+  ]
+}

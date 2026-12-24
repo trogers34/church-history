@@ -1,0 +1,53 @@
+{
+  "name": "Ramon Llull",
+  "slug": "ramon-llull",
+  "short_name": "Llull",
+  "also_known_as": "Raymond Lull; Raimundus Lullus; 'Doctor Illuminatus'",
+  "era": "Medieval",
+  "role": "Majorcan lay philosopher, mystic, and missionary to Muslims; author of the Ars magna",
+  "born": {"year": 1232, "circa": true, "date": "c. 1232", "place": "Palma, Majorca", "sources": ["vita", "bonner"]},
+  "died": {"year": 1316, "circa": true, "date": "Late 1315 or early 1316", "place": "Uncertain: Tunis, at sea, or Majorca; buried in the church of San Francisco, Palma", "cause": "Unknown; a later tradition says he died of injuries after being stoned by a crowd at Bougie (Béjaïa), which modern scholars doubt", "sources": ["bonner", "britannica"]},
+  "summary": "A married courtier in Majorca who, after visions of the crucified Christ around 1263, gave his life to converting Muslims and Jews. He learned Arabic, devised a combinatorial 'Art' meant to prove Christian truths by reason to people of any faith, founded a school for missionaries, and wrote some 260 works in Catalan, Latin, and Arabic, including Blanquerna, one of the first novels in a European vernacular. He travelled to North Africa three times to preach, was jailed and expelled, and urged popes and kings to found language schools and to launch a crusade. A pope later condemned propositions drawn from his works, but he was beatified in the nineteenth century.",
+  "key_dates": [
+    {"year": 1263, "circa": true, "label": "Converts after repeated visions of the crucified Christ; resolves to convert Muslims, write a book against their errors, and found schools for missionaries", "sources": ["vita", "bonner"]},
+    {"year": 1265, "circa": true, "label": "Begins about nine years of study, including Arabic with an enslaved Muslim tutor", "sources": ["vita", "bonner"]},
+    {"year": 1274, "label": "Illumination on Mount Randa; writes the first version of his Art (Ars compendiosa inveniendi veritatem)", "sources": ["vita", "britannica"]},
+    {"year": 1276, "label": "Founds the school of Miramar in Majorca, where Franciscans study Arabic, with King James II of Majorca; approved by Pope John XXI", "sources": ["vita", "bonner"]},
+    {"year": 1283, "circa": true, "label": "Writes Blanquerna, including the Book of the Lover and the Beloved", "sources": ["bonner", "britannica"]},
+    {"year": 1293, "label": "First mission to Tunis; imprisoned and expelled", "sources": ["vita", "bonner"]},
+    {"year": 1307, "label": "Preaches in Bougie (Béjaïa); jailed for about six months, then deported; shipwrecked near Pisa", "sources": ["vita", "bonner"]},
+    {"year": 1311, "label": "Attends the Council of Vienne, which orders chairs of Hebrew, Arabic, and other languages in the main universities", "sources": ["vita", "britannica"]},
+    {"year": 1314, "label": "Final mission to North Africa (Bougie and Tunis)", "sources": ["bonner", "britannica"]}
+  ],
+  "accomplishments": [
+    {"text": "Created the Art (Ars magna), a system of combining basic concepts by letters and rotating figures, meant to demonstrate Christian doctrines by reason; it influenced later thinkers, including Leibniz's idea of a combinatorial logic.", "sources": ["bonner", "britannica"]},
+    {"text": "Wrote some 260 works in Catalan, Latin, and Arabic, and is regarded as a founder of Catalan literary prose.", "sources": ["bonner", "britannica"]},
+    {"text": "Wrote Blanquerna (c. 1283), an early European novel, and the mystical Book of the Lover and the Beloved.", "sources": ["bonner", "britannica"]},
+    {"text": "Wrote the Book of the Gentile and the Three Wise Men, a dialogue in which a Jew, a Christian, and a Muslim courteously present their faiths to a pagan, who is left to choose.", "sources": ["bonner"]},
+    {"text": "Pressed popes and kings for schools to train missionaries in Arabic and other languages; the Council of Vienne (1311–1312) ordered such chairs at Paris, Oxford, Bologna, Salamanca, and the papal court.", "sources": ["vita", "britannica"]},
+    {"text": "Travelled repeatedly to North Africa to debate and preach to Muslims, at great personal risk.", "sources": ["vita", "bonner"]},
+    {"text": "Argued against the Latin Averroists at the University of Paris.", "sources": ["bonner", "britannica"]}
+  ],
+  "persecuted_others_note": "Llull preferred persuasion and debate, but he also urged rulers to compel Jews and Muslims to listen to Christian preaching and, especially after 1291, called for a crusade and the conquest of Muslim lands. Near the end of his life, his tutor's attack on him led to the tutor's imprisonment and death.",
+  "persecuted_others": [
+    {"year": 1305, "date": "c. 1292–1309", "title": "Calls for a crusade and forced attendance at preaching", "targets": "Muslims and Jews", "involvement": "advocated", "summary": "In petitions to popes and kings and in his Liber de fine (1305) and Liber de acquisitione Terrae Sanctae (1309), Llull urged a united military order, a crusade to recover the Holy Land and conquer North Africa, and measures making Jews and Muslims attend Christian sermons. The popes and kings he addressed did not carry out his plans.", "outcome": "No crusade was launched on his plan.", "sources": ["bonner", "britannica"]},
+    {"year": 1274, "circa": true, "title": "Imprisonment of his Arabic tutor", "targets": "The enslaved Muslim who taught him Arabic", "involvement": "took_part", "summary": "According to Llull's own autobiography, his tutor, angered when Llull struck him for blaspheming Christ, attacked him with a knife. Llull had him imprisoned and, while he hesitated over what to do, the tutor hanged himself in prison.", "outcome": "The tutor died by suicide in prison.", "sources": ["vita"]}
+  ],
+  "persecution_note": "Llull was imprisoned and expelled by Muslim authorities in North Africa and attacked by crowds. After his death his teachings were condemned by a pope at the urging of the Dominican inquisitor Nicolau Eymerich.",
+  "persecution": [
+    {"year": 1293, "title": "Imprisoned and expelled from Tunis", "summary": "After disputing with Muslim scholars in Tunis, Llull was arrested and sentenced to death, according to his autobiography, but the sentence was commuted to expulsion at the intervention of a sympathetic scholar.", "responsible": [{"name": "Hafsid authorities of Tunis", "role": "Arrested and expelled him", "jurisdiction": "Hafsid sultanate of Tunis", "type": "state"}], "outcome": "Expelled; he left for Naples.", "sources": ["vita", "bonner"]},
+    {"year": 1307, "title": "Attacked and imprisoned at Bougie", "summary": "Preaching publicly in Bougie, Llull was attacked by a crowd, then held in prison for about six months, where he disputed with Muslim scholars, before being deported.", "responsible": [{"name": "Hafsid authorities of Bougie", "role": "Imprisoned and deported him", "jurisdiction": "Bougie (Béjaïa)", "type": "state"}, {"name": "Crowd in Bougie", "role": "Attacked him", "jurisdiction": "Bougie", "type": "group"}], "outcome": "Deported; his ship was wrecked near Pisa.", "sources": ["vita", "bonner"]},
+    {"year": 1376, "title": "Posthumous condemnation", "summary": "The Dominican inquisitor of Aragon, Nicolau Eymerich, campaigned against Llull's followers and persuaded Pope Gregory XI to condemn propositions drawn from his works for confusing faith and reason. Lullists later argued the bull was obtained irregularly.", "responsible": [{"name": "Nicolau Eymerich", "role": "Inquisitor of Aragon who brought the charges", "jurisdiction": "Inquisition in the Crown of Aragon", "type": "church"}, {"name": "Pope Gregory XI", "role": "Issued the condemnation", "jurisdiction": "Papacy", "type": "church"}], "outcome": "Later popes and the Council of Constance were asked to review it; it was eventually set aside.", "sources": ["bonner", "britannica"]}
+  ],
+  "excommunication_note": "Llull was never excommunicated in his lifetime. In 1376 propositions from his works were condemned by Pope Gregory XI, and in 1559 some of his works were put on the Index; both were later lifted. He was beatified by Pope Pius IX in 1847.",
+  "excommunications": [
+    {"date": "1376", "by": "Pope Gregory XI, at the instigation of Nicolau Eymerich", "authority": "Papacy", "reason": "Propositions drawn from his works held to confuse faith and reason", "status": "Later disregarded; Llull was beatified in 1847", "sources": ["bonner", "britannica"]},
+    {"date": "1559", "by": "Pope Paul IV", "authority": "Index of Prohibited Books", "reason": "Some of his works listed", "status": "Removed from later editions of the Index", "sources": ["britannica"]}
+  ],
+  "sources": [
+    {"id": "vita", "type": "primary", "citation": "Vita coetanea (Contemporary Life), Llull's autobiography dictated in 1311; English trans. in Anthony Bonner, ed., Doctor Illuminatus: A Ramon Llull Reader. Princeton: Princeton University Press, 1993."},
+    {"id": "bonner", "type": "scholarly", "citation": "Anthony Bonner, ed. and trans., Selected Works of Ramon Llull (1232–1316), 2 vols. Princeton: Princeton University Press, 1985."},
+    {"id": "britannica", "type": "reference", "citation": "\"Ramon Llull.\" Encyclopaedia Britannica."},
+    {"id": "wikipedia", "type": "reference", "citation": "\"Ramon Llull.\" Wikipedia.", "url": "https://en.wikipedia.org/wiki/Ramon_Llull"}
+  ]
+}

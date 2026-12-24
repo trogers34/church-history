@@ -96,6 +96,11 @@
     {
       "name": "Jacques de Molay",
       "role": "Last Grand Master of the Templars"
+    },
+    {
+      "name": "Ramon Llull",
+      "role": "Attended and pressed for the chairs of Arabic and other languages",
+      "person": "ramon-llull"
     }
   ],
   "outcomes": [

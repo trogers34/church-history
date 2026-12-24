@@ -137,6 +137,7 @@ Keep this list in sync with `people/` (the tests check it). Grouped by era, olde
 - Bernard of Clairvaux (`bernard-of-clairvaux`)
 - Peter Lombard (`peter-lombard`)
 - Thomas Aquinas (`thomas-aquinas`)
+- Ramon Llull (`ramon-llull`): the user wrote "Raymond Lull"; the stoning at Bougie labelled as tradition
 - John Duns Scotus (`john-duns-scotus`): the user wrote "Dun Scotus"
 - William of Ockham (`william-of-ockham`)
 - John Wycliffe (`john-wycliffe`)
@@ -182,6 +183,7 @@ Keep this list in sync with `people/` (the tests check it). Grouped by era, olde
 - George Whitefield (`george-whitefield`): the user wrote "Whitfield" (the pronunciation)
 - John Wesley (`john-wesley`): starter example
 - Charles Wesley (`charles-wesley`): has a Words and sayings list of hymn lines
+- Rebecca Protten (`rebecca-protten`): Afro-Caribbean Moravian evangelist; relies mainly on Sensbach's biography
 - William Carey (`william-carey`)
 - Charles Finney (`charles-finney`)
 - Charles Hodge (`charles-hodge`)
@@ -372,7 +374,11 @@ one is found. Be explicit that a list is a selection when it can't be complete.
 Update this after every commit that changes the site. Newest first. PR numbers up to #114 refer to
 trogers34/trogers-toolkit; later ones to trogers34/church-history.
 
-- Johannes Oecolampadius (Erasmus's Greek New Testament, Reformer of Basel, figurative reading of 'This is my body',
+- Ramon Llull (the user wrote "Raymond Lull"; the Art, Blanquerna, Miramar, missions to Tunis and Bougie, Council of
+  Vienne language chairs; crusade advocacy; 1376 condemnation, beatified 1847) and Rebecca Protten (enslaved on
+  St. Thomas, Moravian evangelist, 1738 imprisonment over her marriage to Freundlich, Germany, Christiansborg school).
+  Guido de Brès was also requested but is already on the site. Llull linked from Vienne. 96 people, 56 events.
+- **PR #4**: Johannes Oecolampadius (Erasmus's Greek New Testament, Reformer of Basel, figurative reading of 'This is my body',
   Baden 1526 and Marburg 1529, church-run discipline; approved abolition of the Mass and measures against Anabaptists).
   94 people, 56 events.
 - **PR #3**: Felix Manz (the user wrote "Felix munz"; Swiss Brethren co-founder, first believers' baptisms 21 January 1525, repeated
